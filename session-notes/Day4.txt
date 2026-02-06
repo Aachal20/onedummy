@@ -1,0 +1,144 @@
+Loops in Java
+==============
+The Java for loop is used to iterate a part of the program several times. If the number of iteration is fixed,then we have to use for loop
+
+There are three types of for loops in Java.
+=====================================
+Simple for Loop
+Java Nested for Loop
+For-each or Enhanced for Loop
+
+
+Java Simple for Loop
+===================
+Syntax:
+for(initialization; condition; increment/decrement){    
+//statement or code to be executed    
+}  
+
+Java Nested for Loop
+===================
+If we have a for loop inside the another loop, it is known as nested for loop.
+Syntax:
+for(initialization; condition; increment/decrement){    
+   for(initialization; condition; increment/decrement){    
+       //statement or code to be executed    
+   }  
+}  
+
+
+Java for-each Loop
+=================
+The for-each loop is used to traverse array or collection in Java. It is easier to use than simple for loop.
+It returns element one by one in the defined variable.
+
+
+In Java, a foreach loop, also known as an enhanced for loop, is a simplified way to iterate over arrays and collections 
+such as ArrayList, HashSet, HashMap, etc. 
+It was introduced in Java 5 to provide a more readable and concise syntax for iterating over elements in a collection or an array.
+
+
+Syntax:
+
+for(data_type variable : array_name){    
+//code to be executed    
+}    
+
+Example with an Array
+---------------------------------
+public class ForEachExample {
+    public static void main(String[] args) {
+        int[] numbers = {1, 2, 3, 4, 5};
+
+        for (int number : numbers) {
+            System.out.println(number);
+        }
+    }
+}
+
+01. WAJ to print below pattern
+*
+**
+***
+****
+
+02. WAJ to print below pattern but using using inner for loop in decrement operator
+*
+**
+***
+****
+
+03. WAJ to print below pattern.
+*****
+****
+***
+**
+*
+
+
+
+04. WAJ to print below pattern.
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+
+05. WAJ to print below pattern.
+
+
+     * 
+    * * 
+   * * * 
+  * * * * 
+ * * * * * 
+* * * * * * 
+
+int i, j, k
+for(){
+	for(){
+	//spaces
+	}
+	
+	for(){
+	//star
+	}
+}
+
+
+06. WAJ to print below pattern.
+* * * * * 
+ * * * * 
+  * * * 
+   * * 
+    * 
+
+07. WAJ to print below pattern.
+ * * * * *
+ *       *
+ *       *
+ *       *
+ * * * * *
+
+
+08. WAJ to print below pattern.
+ *
+ * *
+ *   *
+ *     *
+ * * * * *
+
+
+09. WAJ to print below pattern.
+*
+ *
+  *
+   *
+    *
+
+
+

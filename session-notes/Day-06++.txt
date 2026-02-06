@@ -1,0 +1,20 @@
+Day-06
+--------
+
+what is Exception
+Exception is a run time error occurred during program execution due to some wrong input.
+or conduction not match.
+
+To handle that exception we need to write some code.
+
+what happened when exception come?
+----------------------------------------
+The stmt which placed after exception raising stmt will not execute.
+and program gets terminated abnormally.
+
+To stop this abnormal termination we need to handle this code by using below 
+kw in program
+try catch finally
+
+
+what is Excep Handling

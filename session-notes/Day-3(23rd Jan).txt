@@ -1,0 +1,294 @@
+Day-3(23rd Jan)
+=================
+
+
+what is operator and its type
+------------------------------
+Operator in Java is a symbol that is used to perform operations. For example: +, -, *, / etc.
+
+There are many types of operators in Java which are given below:
+===============================================================
+Unary Operator,
+Arithmetic Operator,
+Relational Operator,
+Logical Operator,
+Assignment Operator.
+Ternary Operator and
+
+Decision Making Statement
+if Statement
+if else Statement
+is else if Statement
+Nested if Statement
+
+Switch Statement
+
+
+Loops and its types
+-------------------
+for loop
+	nested for loop
+while loop
+do while loop
+
+For Each Loop or Enhanced For loop(Java 1.5 version)
+
+
+
+
+Unary Operator
+	. preIncrement  -> ++
+	. postIncrement  
+
+	. preDecrement
+	. postDecrement
+
+int a = 10;
+sysout(++a);   //  operataion will performed here 1+10 => 11
+sysout(a++);   //initially stmt will print then operataion will performed
+		11+1 => 12
+sysout(--a);
+sysout(a++);
+	
+	
+
+Operators in Java
+==================
+Operator in Java is a symbol that is used to perform operations. For example: +, -, *, / etc.
+
+There are many types of operators in Java which are given below:
+===============================================================
+Unary Operator,
+Arithmetic Operator,
+Relational Operator,
+Logical Operator,
+Assignment Operator.
+Ternary Operator and
+
+Java Unary Operator
+===================
+The Java unary operators require only one operand. Unary operators are used to perform various operations i.e.:
+
+1. incrementing/decrementing a value by one
+
+
+Java Unary Operator Example: ++ and --
+
+public class OperatorExample{  
+public static void main(String args[]){  
+	int x=10;  
+	System.out.println(x++);//10 (11)  
+	System.out.println(++x);//12  
+	System.out.println(x--);//12 (11)  
+	System.out.println(--x);//10  
+}}  
+++++++++++++++++++++++++++++++
+
+Java Arithmetic Operators
+========================
+Java arithmetic operators are used to perform addition, subtraction, multiplication, and division. They act as basic mathematical operations.
+
+Java Arithmetic Operator Example
+public class OperatorExample{  
+public static void main(String args[]){  
+	int a=10;  
+	int b=5;  
+	System.out.println(a+b);//15  
+	System.out.println(a-b);//5  
+	System.out.println(a*b);//50  
+	System.out.println(a/b);//2  
+	System.out.println(a%b);//0  
+}}  
+
++++++++++++++++++++++++++++++++
+Logical Operator,
+=================
+&&
+1 (true)	1 (true)  =>	true
+1 (true)	0 (false)	false
+0 (false)	1 (true)	false
+0 (false)	0 (false)	false
+
+||
+true	true	true
+true	false	true
+false	true	true
+false	false	false
+
+
+
+Java AND Operator Example: Logical && 
+==========================
+
+package in.other.operators.practice;
+public class Test04_LogicalOperators {
+    public static void main(String[] args) {
+    	//-------Logical &&
+        int a = 50;   // 0101 in binary
+        int b = 60;   // 0011 in binary
+       
+     
+        if(a==50 && b==60) {
+        	System.out.println("yes 1st condition is true");
+        }
+        
+
+        if(a==0 && b==60) {
+        	System.out.println("yes 2nd condition is true");
+        }
+        
+        //--------Logical || (OR)
+        if(a==0 || b==0) {
+        	System.out.println("yes 1st Logicals condition is true");
+        }
+        
+        //-------!
+        if(!(a==50)) {
+        	System.out.println("yes 1st condition is true");
+        }
+        
+        if("ram" != ("sham")) {
+        	
+        }
+    }
+}
+==================================================================
+
+Loop
+====
+for loop
+while loop
+do while loop
+
+Decision making stmt
+--------------------
+
+
+switch stmt
+----------------
+
+switch(1)
+   case 1 :
+		stmt 1
+		break;
+   case 2 : 
+		stmt 2
+		break;
+
+
+  default : 
+		stmt 1
+
+
+
+
+
+
+The Java switch statement executes one statement from multiple conditions.
+ It is like if-else-if ladder statement. 
+
+
+Switch Syntax
+---------------------
+switch(expression){    
+case value1:    
+ //code to be executed;    
+ break;  //optional  
+case value2:    
+ //code to be executed;    
+ break;  //optional  
+......    
+    
+default:     
+  code to be executed if all cases are not matched;  
+}    
+
+Example-01
+------------------
+public class SwitchExample {  
+public static void main(String[] args) {  
+    //Declaring a variable for switch expression  
+    int number=20;  
+    //Switch expression  
+    switch(number){  
+    //Case statements  
+    case 10: System.out.println("10");  
+    break;  
+    case 20: System.out.println("20");  
+    break;  
+    case 30: System.out.println("30");  
+    break;  
+    //Default case statement  
+    default:System.out.println("Not in 10, 20 or 30");  
+    }  
+}  
+}  
++++++++++++++++++++++++++++++++++++++++++++++++
+Example-02 : WAP to print which day is today.
+-------------------
+class Test34_switch{
+
+	public static void main(String[] args){
+		dayName(8);
+	}
+
+	static void dayName(int day) {
+		switch(day){
+			case 1:
+				System.out.println("Today is MON");
+				break;
+				
+			case 2:
+				System.out.println("Today is TUE");
+				break;
+
+			case 3: 
+				System.out.println("Today is WED");
+				break;	
+
+			case 4:
+				System.out.println("Today is THU");
+				break;
+
+			case 5:
+				System.out.println("Today is FRI");
+				break;
+				
+			case 6:
+				System.out.println("Today is SAT");
+				break;
+
+			case 7: 
+				System.out.println("Today is SUN");
+				break;
+
+			default: 
+				System.out.println("Invalid number");
+				System.out.println("Enter between (1-7) only");		
+
+		}//switch close
+	}//method close
+}//class close
+
++++++++++++++++++++++++++++++++++++++++++++++++++=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

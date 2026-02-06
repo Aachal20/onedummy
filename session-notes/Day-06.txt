@@ -1,0 +1,199 @@
+Day-5
+-------
+Inheritance
+Encapsulation
+
+polymorphism
+	poly-> many
+	morphim->forms
+
+two types of poly
+	1. compile time ploy/static bininding/method overloading
+	2. run time poly/method overriding
+
+
+Defining multiple methods inside one class with same name, same return type but diff parameters list
+called as method overloading
+
+Overridng the same method of super class in sub class with same method name
+and same parameters called as method overdding.
+runtime poly...
+
+
+
+why
++++++
+deposit(cash)
+deposit(cheque)
+deposit(card)
+
+
+depositvaicash
+depoviache..
+de......
+
+
+		
+Abstartction
+==============
+Hiding the details
+
+
+//what is constructor
+Constru is a special type of method in class
+constrcutor name and class name must be same.
+all the 4 modifiers you can apply on constructor .
+constructor does not contain the return type .
+
+we can call to constructor along with the new kw
+
+THree types of constru
+1. Default constructor : compiler generated constructor
+2. Param constructor :developer written constructor with some parameters
+3. Non Param constructor : developer written constructor without some parameters
+
+if explicitly developer or tester put constructor then Compiler will not generate the
+default constructor.
+but if there is no any defined constructor, then by default there compiler will generate the default constructor.
+
+
+
+
+
+
+
+
+
+
+
+
+Example
+===========
+BankAccount
+    accnum
+   accHname
+   balance
+   
+
+Customer  end 
+     By creteing object we can acces the field directly.Here chance of entering some wrong value
+
+
+
+Loose Data security(Disadvanatages)
+---------------------------------------------
+
+1] Any one can access object data
+2] Wrong values can be stored
+3] Code Redudency
+4] For every change we must modify complete project
+
+
+
+
+Data Hiding  & Encapsulation
+=========================
+BankAccount
+    accnum
+   accHname
+   balance
+   
+
+Customer 
+
+    Through public setter and getter method only.Here we implementing the data hiding.
+  
+
+
+Advanatages
+=============
+-> If we used setter and getter method  We must to crete object of a class
+-> Invoke setter method to store value
+-> Invoke getter method to read value
+(note: here we used private Variable ,and public set and get method)
+
+
+What is Encapsulation   
+===================
+
+
+1]   It is one of the OOP principle
+
+2]  The process of wrapping up of variable and method as one unit
+     by using a class and operating those variable only via methods 
+      either for reading or modifying values is called encapsulation
+
+      OR
+ 
+    The process of defining a class by hiding its data from direct access from the outside class members; 
+    and providing its acces only through publicily accessible setter and getter methods with proper validation 
+      and authentication is called encapsulation 
+
+latish...speak
+expin
+3] By developing encapsulation we are hiding data direct access from other objects
+    and providing access via publicily avilable getter and setter methods 
+   with proper validation.
+
+
+4] Hence through encapsulation
+      we will get security to object data
+       and resuability ,centralized modification to object code
+
+
+5]  Example  :   capsule which is mixed of several medicines.
+
+
+6]   We can create a fully encapsulated class in Java by making all the data members of the class private. 
+        Now we can use setter and getter methods to set and get the data in it.
+
+
+The Java Bean class is the example of a fully encapsulated class.
+
+
+Problems if we do not implement encapsulation
+--------------------------------------------------------------------
+
+1] Unauthorized peope can access our object data
+2] Wrong values can be stored
+3] code modication in one object will get effected to other part of the project
+
+
+Advanatages
+-------------------
+1] we can stop unauthorise   people accesing or obj data
+2]  we can stop storing wrong values
+3] we can modify code without effecting other parts in project
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+CLassroom Assignement
+=======================
+1] Develop a program to create RWO BankAccount in Programming world
+     with the properties bankName ,accNum , accHname ,activeStatus
+--> provide access to above properties only via setter & getter method
+       to intialzie ,read and modify value
+--> Display value through getter method
+----------------------------------------------------------------------------------------
+Assignement
+============
+2]  Develop a program to create RWO Student in Programming world
+     with the properties studentNo, studentName ,studentCource,studentFee(fields are must be private)
+--> provide access to above prop only via setter & getter method
+       to intialzie ,read and modify value      
+--> Display value through getter method
+--> Mandatory to create two objects.
+------------------------------------------------------------------------------------------
+Assignement
+============
+2]  Develop a program to create RWO MobilePhone in Programming world
+     with the properties  brand, modelNumber, ownerName, isLocked. (make it as private)
+--> provide access to above prop only via setter & getter method
+       to intialzie ,read and modify value
+--> Display value through getter method
+
+
+
+DALVI SIR...INSIGHTED..
+
+

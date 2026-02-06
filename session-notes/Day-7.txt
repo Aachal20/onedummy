@@ -1,0 +1,40 @@
+Day-7
+------
+
+what is throw and throws kw
+
+
+Multithreading
+String Handling
+
+Collection
+--------------
+what is collection
+collection is a group of diff types obj object
+as homogenous , heterogeneous, unique. duplicate
+to carry from one layer to another layer of project.
+
+
+Collection Hierarchy -> simple in array
+Map Hierarchy -> key and value format
+
+
+Collection Hierarchy 
+List Interface
+	1. Vector
+	2. Array List
+	3. LinkedList
+	4. Stack
+Set Interface
+	1. HashSet
+	2. Tree Set
+	3. LinkedHashSet
+Queue Interface
+	1. Priority queue
+	2. Deque
+
+
+
+
+
+

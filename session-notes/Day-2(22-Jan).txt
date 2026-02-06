@@ -1,0 +1,95 @@
+Day-2(22-Jan)
+++++++++++++++
+what is variable and its type
+variable is a named memory location.
+which is used to store single value or multiple value
+
+int a = 10;     a -> variable name
+
+Object obj = new Object();    obj -> ref variable
+new -> used to create the object
+Object() -> Constructor
+
+types of variable
+-------------------
+Static variable -> the variable which contain static kw
+Non Static Variable -> the variable which does not 
+			contain static kw
+
+local variable -> defined only inside method(either main method or user defined methd)
+parameterized varaibale
+
+
+How to access the varaiable
+
+you can access directly to static variable
+you can access non static variable by only using object
+you can access local variable directly but only inside a method.
+
+
+
+Predefined method --> already defined in JDK library
+User Defined method -> as a user/developer/tester defined programming eleme
+
+
+What is Method
+	Method is sub block of a class.
+	it contains a group of stmt.
+	printing stmt you can put inside method.
+	
+types of method
+	static method  -> contains static kw
+	non static method -> does not contained the static kw
+
+what is main method
+	Main method is the entry point in our program
+	Main method is used to execute the java program.
+	without MM you can run the program.
+	MM is called by JVM.
+	
+	public -> Accessibility modifier 
+	static -> directly you can call it/no need to create the object
+	void -> return type(main method does not return anything)
+	main -> method name
+	String[] args -> to collect the input from end user...
+			 every value enter through keyboard is consider in string fromat only
+
+
+
+
+
+what is operator and its type
+------------------------------
+Operator in Java is a symbol that is used to perform operations. For example: +, -, *, / etc.
+
+There are many types of operators in Java which are given below:
+===============================================================
+Unary Operator,
+Arithmetic Operator,
+Relational Operator,
+Logical Operator,
+Assignment Operator.
+Ternary Operator and
+
+Decision Making Statement
+if Statement
+if else Statement
+is else if Statement
+Nested if Statement
+
+Switch Statement
+
+
+Loops and its types
+-------------------
+for loop
+	nested for loop
+while loop
+do while loop
+
+For Each Loop or Enhanced For loop(Java 1.5 version)
+
+
+
+
+

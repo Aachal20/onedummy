@@ -1,0 +1,173 @@
+Manual Testing
+Core Java
+Selnium Autom Tool
+
+Project
+
+GEN-AI
+iChat
+
+Core Java
++++++++++++++
+Java Introduction
+History 
+Installation Of Eclipse IDE
+Installation Of JDK sowft
+Fundamentals Of Java
+	1. Java Keyword
+	2. Identifiers
+	3. Data Types
+	4. Variable and its type
+	5. Method and its type
+	6. Main Method
+
+Opearators and its Type
+Loop and its types
+Decision Making Stmt
+
+
+IDE --> Integrated Develop Env
+Editior Software...which used to write a programs
+
+what is program  ---> set of Instructions or statement
+-----------------
+
+what is a workspace.....
+
+Tea...coeffe...
+Milk + Coeffe powder + Sugar--->  Coeffe..
+
+JDK- Java Develop Kit
+	compiler + JVM(Intrepreter)
+
+JVM - Java virtul machine
+
+
+Compiler ---> identify the syntactical error...and read program from top to bottom
+
+JVM -> Run the program and give the output on console window	
+
+
+3 essential part of Program
++++++++++++++++++++++++++++++
+class Block
+Main method block
+Printing stmt ---sysout
+
+
+class Sample{
+ 
+   public static void main(String[] args){
+
+	System.out.println("hfjfhsjfh");
+   }
+
+
+}
+
+
+Folder ---- > file
+Package-----> class (two words....), sepertaed by . symbol
+		
+Java is case sessitive programming lanag
+Computer understand only macine level language
+
+Human being--- hindi/marathi/English
+
+A --asci value is 65
+a --------------- 97   very much differ
+
+
+what is Java
+Why Java---- internet based appli
+
+
+what is Keyword ----> predefied keyword..50+ KW
+			for loop while loop....break
+			continue  
+			final abstract 
+			extends implemenet
+			private/protec/default/public
+			if..else if 
+			try and catch/ finally
+			new
+			data type --> 8 types int char float....
+			String
+			
+what is identifier : the name of basic programming element called s IDe
+		class name
+		main --> method name
+		variable name ---> int personage = 22;
+				    String personName = "Raja"
+
+3  Rules to write Identifier in Java
+===================================
+
+int CompanyAge = 22;
+
+1. you can not start Identifier name with digit..but in between or at end u can used digit.
+
+2. you can not put space in between..you can used  underscore(__)
+	
+3. No special character is allowed other than $ symbol
+
+
+
+what is Data type and its type
+	A set of Keywords called as a Data Type.
+	which specify what type of data and what range of data you want to store
+
+
+Student
++++++++++
+studentAge  -- numeric
+studentName --- group of char....word
+gender ----- single character
+courseName -- group of char....word
+courseFee-- numeric
+MobileNo ---numeric
+
+
+8 types of Data types
+
+primitive DT and Non -primit DT
+
+byte
+short
+int 
+long
+
+float
+double
+
+Boolean   true and false
+char  
+
+Non -primit DT 
+String /Enum / class / interface / array
+
+1 min --- 60 sec
+1 byte  -- 8 bits
+2 byte ---- 8+8 => 16 bits
+
+int -> 4 byte ---> 32 bits
+
+
+
+Day-2
+++++++++
+what is variable and its type
+what is opearator and its type
+
+
+
+
+
+
+
+
+
+
+
+
+

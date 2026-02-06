@@ -1,0 +1,112 @@
+what is class
+class is a user defined data type
+class is a collection of variables and methpd
+we can create multiple object of single class
+
+
+
+
+
+what is Object
+Object is a real world entity.
+
+Employee
+	int eno
+	String ename
+	long mob_no
+	String loc
+
+OOPs Introd
+
+
+Inheritance
++++++++++++++
+what is Inheri
+Diff types of Inheri
+How to impl inheritance
+Real time ex..
+
+
+Inheri is an OOPs principle..
+in which we inherit the super class members into sub class.
+Here we get two features as chewability and Reusability
+
+whenever you crate sub class object..automatically super class object also get created.
+And you can access the super class member.
+
+
+There are two ways to impl
+	1. using extend Kw
+	2. Using impl kw
+
+
+class A{
+ int a;
+
+}
+
+class B extends A{
+ 
+}
+class C extends B{
+ 
+}
+
+
+What is Interface
+++++++++++++++++++++++
+
+
+Interface i1{
+
+}
+
+class  Ex implement i1{
+
+
+}
+
+
+Diff types
+++++++++++++
+single level  --> betw two classes
+Multi level  -> more than two classess
+Multiple inh -> Java does not support/ ambiguity error
+Hybrid     -> 
+Hierarchical Inher ->
+
+
+OOPs principles
+	Encapasulation
+	Inheritance
+	Polymorphism
+	Abstraction
+
+
+What is Encapsulation
+	It provide security to our code.
+	we can not access the private member outside the class
+	but we can access it using publicly availbale getter and setter methods
+
+
+how to imple it?
+	by declaring the variable as private
+	By defining the public setter and getter method
+Real time example
+
+
+
+IRCTC App
+Amazon flipcart
+Phone pay
+Dominoss swiggy
+Stock Market
+
+
+
+
+
+
+
+
+wrapper class
